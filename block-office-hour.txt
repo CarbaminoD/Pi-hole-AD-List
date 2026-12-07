@@ -1,0 +1,9 @@
+! Title: Office hours blocklist
+! Description: Sites to block on office AdGuard Home during working hours
+! Last updated: 2026-12-07
+!
+! Instagram (fbcdn.net is deliberately left out: Facebook uses it too)
+||instagram.com^
+||cdninstagram.com^
+||instagr.am^
+||ig.me^
