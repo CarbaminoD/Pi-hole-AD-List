@@ -7,3 +7,11 @@
 ||cdninstagram.com^
 ||instagr.am^
 ||ig.me^
+
+! TikTok (byteoversea/ibyteimg left out: shared with other ByteDance apps such as CapCut and Lark)
+||tiktok.com^
+||tiktokv.com^
+||tiktokcdn.com^
+||tiktokcdn-us.com^
+||ttwstatic.com^
+||musical.ly^
