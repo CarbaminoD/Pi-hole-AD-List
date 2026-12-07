@@ -1,0 +1,52 @@
+! Title: Stock and trading websites
+! Description: Blocked on office AdGuard Home during working hours
+! Last updated: 2026-12-07
+
+! ==============================================================================
+! FOUND IN OUR OFFICE QUERY LOG (2026-12-07)
+! ==============================================================================
+||finviz.com^
+||investingchannel.com^
+
+! ==============================================================================
+! THAI MARKET, DATA AND STOCK NEWS
+! ==============================================================================
+||settrade.com^
+||set.or.th^
+||setsmart.com^
+||finnomena.com^
+||jitta.com^
+||thaivi.org^
+||stockradars.co^
+||kaohoon.com^
+||thunhoon.com^
+||hoonsmart.com^
+||mitihoon.com^
+||efinancethai.com^
+||share2trade.com^
+
+! ==============================================================================
+! GLOBAL SCREENERS, ANALYSIS AND MARKET NEWS
+! ==============================================================================
+||tradingview.com^
+||investing.com^
+||stockanalysis.com^
+||tipranks.com^
+||simplywall.st^
+||gurufocus.com^
+||zacks.com^
+||seekingalpha.com^
+||marketbeat.com^
+||marketwatch.com^
+||stocktwits.com^
+||macrotrends.net^
+
+! ==============================================================================
+! BROKERS AND TRADING PLATFORMS
+! ==============================================================================
+||webull.com^
+||moomoo.com^
+||etoro.com^
+||interactivebrokers.com^
+||exness.com^
+||xm.com^
