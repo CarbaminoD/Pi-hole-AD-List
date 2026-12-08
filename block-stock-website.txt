@@ -12,7 +12,7 @@
 ! THAI MARKET, DATA AND STOCK NEWS
 ! ==============================================================================
 ||settrade.com^
-||set.or.th^
+! ||set.or.th^  (unblocked: official SET website)
 ||setsmart.com^
 ||finnomena.com^
 ||jitta.com^
