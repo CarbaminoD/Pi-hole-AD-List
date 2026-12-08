@@ -1,0 +1,5 @@
+! Title: Cloudflare WARP block
+! Description: Stop the 1.1.1.1 / Cloudflare One client from bypassing office DNS
+! Last updated: 2026-12-08
+
+||cloudflareclient.com^
